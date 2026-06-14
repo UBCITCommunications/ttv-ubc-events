@@ -1,22 +1,8 @@
 {
-  "generated_at": "2026-06-13T14:58:07.002789+00:00",
+  "generated_at": "2026-06-14T15:06:42.071943+00:00",
   "window_days": 14,
-  "count": 18,
+  "count": 20,
   "events": [
-    {
-      "id": 10021178,
-      "title": "UBC Farm Community Workshops",
-      "url": "https://events.ubc.ca/event/ubc-farm-community-workshops/2026-06-13/",
-      "start": "2026-06-13 11:00:00",
-      "end": "2026-06-13 12:00:00",
-      "all_day": false,
-      "cost": "",
-      "venue": "UBC Farm",
-      "city": "Vancouver",
-      "image": "https://events.ubc.ca/wp-content/uploads/2026/03/Spring-workshops-2026-1-mB-version-1024x576.jpg",
-      "type": "Workshop",
-      "summary": "The UBC Farm offers a robust lineup of 50+ workshops per year, on a wide range of topics, such as gardening, cooking, baking, food preservation, herbs, plant walks, foraging, and more. In our upcoming series, in addition to popular favorites, such as Sourdough Baking, Art of Cheese, and Spring Foraging, we also have several special offerings, including a “Growing In Small Spaces” Short Course , a series of Thursday evening gardening / growing workshops , Dim Sum & Live Jazz , and Weekly…"
-    },
     {
       "id": 83521,
       "title": "Protecting Your Research, Part II: Cybersecurity Hygiene",
@@ -254,6 +240,48 @@
       "image": "https://events.ubc.ca/wp-content/uploads/2026/05/UBC-Events-Calendar-School-Health-Hubs-Advancing-Collaborative-Child-and-Youth-Health-Care-in-Schools-1024x576.png",
       "type": "Event",
       "summary": "This session will highlight how integrating health services within school environments can enhance access to care, support prevention efforts, and improve outcomes for children and youth. The webinar features a panel of expert presenters, and attendees will have the chance to ask questions in real-time."
+    },
+    {
+      "id": 10021179,
+      "title": "UBC Farm Community Workshops",
+      "url": "https://events.ubc.ca/event/ubc-farm-community-workshops/2026-06-27/",
+      "start": "2026-06-27 10:30:00",
+      "end": "2026-06-27 12:00:00",
+      "all_day": false,
+      "cost": "",
+      "venue": "UBC Farm",
+      "city": "Vancouver",
+      "image": "https://events.ubc.ca/wp-content/uploads/2026/03/Spring-workshops-2026-1-mB-version-1024x576.jpg",
+      "type": "Workshop",
+      "summary": "The UBC Farm offers a robust lineup of 50+ workshops per year, on a wide range of topics, such as gardening, cooking, baking, food preservation, herbs, plant walks, foraging, and more. In our upcoming series, in addition to popular favorites, such as Sourdough Baking, Art of Cheese, and Spring Foraging, we also have several special offerings, including a “Growing In Small Spaces” Short Course , a series of Thursday evening gardening / growing workshops , Dim Sum & Live Jazz , and Weekly…"
+    },
+    {
+      "id": 78037,
+      "title": "Homesteading: Is It The Lifestyle For You?",
+      "url": "https://events.ubc.ca/event/homesteading-is-it-the-lifestyle-for-you/",
+      "start": "2026-06-27 10:30:00",
+      "end": "2026-06-27 12:00:00",
+      "all_day": false,
+      "cost": "",
+      "venue": "UBC Farm",
+      "city": "Vancouver",
+      "image": "https://events.ubc.ca/wp-content/uploads/2026/04/06-27-26-Homesteading-scaled-e1776098180457-1024x576.jpg",
+      "type": "Workshop",
+      "summary": "Homesteading: Is It the Lifestyle for You? is a practical, no-nonsense workshop for individuals considering a transition to land-based living or small-scale self-sufficiency. This session takes an honest look at the financial investment, physical labor, time commitment, and long-term planning required to build a sustainable homestead. Participants will explore common misconceptions, assess personal readiness, and examine the realities of land selection, infrastructure, livestock care, and daily…"
+    },
+    {
+      "id": 10021352,
+      "title": "Kids’ Story Time at UBC Bookstore",
+      "url": "https://events.ubc.ca/event/kids-story-time-at-ubc-bookstore/2026-06-27/",
+      "start": "2026-06-27 13:00:00",
+      "end": "2026-06-27 14:00:00",
+      "all_day": false,
+      "cost": "Free",
+      "venue": "UBC Bookstore",
+      "city": "Vancouver",
+      "image": "https://events.ubc.ca/wp-content/uploads/2026/04/KidsStoryTime1-1280x720px-1024x576.png",
+      "type": "Event",
+      "summary": "The UBC Bookstore is pleased to invite you for Kids’ Story Time, on the last Saturday of every month. Arrive early for free coffee and hot chocolate from The Corner Store, then settle in for Kids’ Story Time in our children’s book area. All are welcome to enjoy this free, family event. No registration is required. Our next Kids’ Story Time is: Saturday, April 25, from 1:00 – 2:00pm We look forward to seeing you there! Upcoming dates: Saturday, April 25 Saturday, May 30 Saturday, June 27…"
     }
   ]
 }
