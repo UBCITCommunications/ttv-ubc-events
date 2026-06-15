@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-06-14T15:06:42.071943+00:00",
+  "generated_at": "2026-06-15T17:58:33.580788+00:00",
   "window_days": 14,
-  "count": 20,
+  "count": 21,
   "events": [
     {
       "id": 83521,
@@ -282,6 +282,20 @@
       "image": "https://events.ubc.ca/wp-content/uploads/2026/04/KidsStoryTime1-1280x720px-1024x576.png",
       "type": "Event",
       "summary": "The UBC Bookstore is pleased to invite you for Kids’ Story Time, on the last Saturday of every month. Arrive early for free coffee and hot chocolate from The Corner Store, then settle in for Kids’ Story Time in our children’s book area. All are welcome to enjoy this free, family event. No registration is required. Our next Kids’ Story Time is: Saturday, April 25, from 1:00 – 2:00pm We look forward to seeing you there! Upcoming dates: Saturday, April 25 Saturday, May 30 Saturday, June 27…"
+    },
+    {
+      "id": 78047,
+      "title": "The Art of the French Macaron",
+      "url": "https://events.ubc.ca/event/the-art-of-the-french-macaron/",
+      "start": "2026-06-28 13:30:00",
+      "end": "2026-06-28 16:30:00",
+      "all_day": false,
+      "cost": "",
+      "venue": "UBC Farm",
+      "city": "Vancouver",
+      "image": "https://events.ubc.ca/wp-content/uploads/2026/04/06-28-26-The-Art-of-the-French-Macaron-scaled-e1776098123890-1024x577.jpg",
+      "type": "Workshop",
+      "summary": "Is the mini sandwich cookie as challenging as they say it is? What if you could master this fancy treat with the same confidence as a Laduree pastry chef? In this workshop, you’ll be guided step-by-step and learn successful tips for mastering the art of the delicate meringue. Participants will also learn to make a delightful filling from scratch, and discover pairings to enhance the flavour profile of the macaron. It’s time to showcase how you’re taking your baking to the next level! Growing…"
     }
   ]
 }
