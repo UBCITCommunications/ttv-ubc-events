@@ -1,22 +1,8 @@
 {
-  "generated_at": "2026-06-15T17:58:33.580788+00:00",
+  "generated_at": "2026-06-16T18:03:33.278173+00:00",
   "window_days": 14,
-  "count": 21,
+  "count": 20,
   "events": [
-    {
-      "id": 83521,
-      "title": "Protecting Your Research, Part II: Cybersecurity Hygiene",
-      "url": "https://events.ubc.ca/event/protecting-your-research-part-ii-cybersecurity-hygiene/",
-      "start": "2026-06-15 11:00:00",
-      "end": "2026-06-15 12:00:00",
-      "all_day": false,
-      "cost": "Free",
-      "venue": "Online/Virtual Event",
-      "city": "",
-      "image": "https://events.ubc.ca/wp-content/uploads/2026/05/people-with-laptops_1280x720-1024x576.jpg",
-      "type": "Seminar",
-      "summary": "Following our previous webinar led by UBC’s Advanced Research Computing (ARC) Research Cybersecurity and Compliance team, this session will take a deeper dive into practical cybersecurity hygiene. Through institutional-policy-agnostic and practical suggestions, learn more about what you can do to protect yourself and your team within and outside the work environment. Participants are encouraged to bring questions about their own specific use cases."
-    },
     {
       "id": 10021269,
       "title": "Chung | Lind Gallery Weekly Drop-In Tour",
